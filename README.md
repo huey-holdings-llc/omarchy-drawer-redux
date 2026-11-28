@@ -4,12 +4,13 @@ Collapse the bar widgets you rarely need into one drawer button, without
 disabling them. Pick a widget from the drawer and its own panel opens right
 under the button.
 
-> [!NOTE]
-> **Omarchy 4.5 does this natively.** Drag a widget into the bar's tray section
-> and it lives in the tray drawer, behind the chevron, still running. For most
-> people that makes this plugin redundant. Drawer Redux still works on 4.5 and
-> keeps its click-to-open panel with grid and list views, but expect it to move
-> into maintenance mode. See [Moving to the native drawer](#moving-to-the-native-drawer).
+> [!IMPORTANT]
+> **Maintenance mode through March 2027.** Omarchy 4.5 does this natively: drag
+> a widget into the bar's tray section and it lives in the tray drawer, behind
+> the chevron, still running. Drawer Redux still works on 4.5 and will get fixes
+> if an Omarchy update breaks it, but no new features. In March 2027 we'll decide
+> whether to deprecate it. New here? Use the native drawer. Already using Redux?
+> See [Moving to the native drawer](#moving-to-the-native-drawer).
 
 ![Omarchy Drawer Redux](preview.png)
 
@@ -112,9 +113,10 @@ Also:
   plugin, hiding bar widgets without disabling them.
 - What only Drawer Redux has: a click-to-open panel under its button, with grid
   previews and a compact list.
-- The plan is maintenance mode: fixes if an Omarchy update breaks it, no new
-  features. If the native drawer turns out to cover everything, the plugin will
-  be deprecated and its marketplace listing withdrawn.
+- In maintenance mode since 2026-11-27, through March 2027: fixes if an
+  Omarchy update breaks it, no new features. The marketplace listing stays up
+  until then. In March 2027 we decide whether to deprecate the plugin and
+  withdraw the listing.
 - The drawer relies on Omarchy internals that have no stability promise, so an
   Omarchy update could break it. A fix or a clear notice will follow if it does.
 

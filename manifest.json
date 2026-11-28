@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "id": "io.github.huey-holdings-llc.omarchy-drawer-redux",
   "name": "Omarchy Drawer Redux",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "author": "Corey Tyhurst",
   "license": "MIT",
-  "description": "Collapse chosen bar plugins into a tray-style drawer, with grid and list views, drag-and-drop reordering and previews.",
+  "description": "Maintenance mode: collapse chosen bar plugins into a tray-style drawer, with grid and list views, drag-and-drop reordering and previews.",
   "kinds": [
     "bar-widget",
     "service"
@@ -16,7 +16,7 @@
   },
   "barWidget": {
     "displayName": "Omarchy Drawer Redux",
-    "description": "Collapse chosen bar plugins into a tray-style drawer, with grid and list views, drag-and-drop reordering and previews.",
+    "description": "Maintenance mode: collapse chosen bar plugins into a tray-style drawer, with grid and list views, drag-and-drop reordering and previews.",
     "category": "Status",
     "allowMultiple": false,
     "defaultSection": "center",
