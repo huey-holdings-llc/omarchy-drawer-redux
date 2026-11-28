@@ -5,6 +5,13 @@ All notable changes to this project are documented here. Format follows
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-11-27
+
+### Changed
+- Maintenance mode through March 2027: fixes if an Omarchy update breaks the
+  plugin, no new features. Omarchy 4.5's native tray drawer covers the core job;
+  the README explains how to move to it.
+
 ## [1.0.1] - 2026-11-20
 
 ### Changed
